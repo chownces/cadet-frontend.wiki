@@ -1,9 +1,9 @@
 # Mobile Workspace Set-up
-## Libraries used
+### Libraries used
 * react-responsive
 * react-draggable
 * styled-components
-## Feature and render logic 
+### Feature and render logic 
 * Responsive on mobile 
 * Draggable REPL
 
