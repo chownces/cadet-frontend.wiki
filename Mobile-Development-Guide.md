@@ -19,6 +19,7 @@ With the introduction of the Mobile Workspace component, contributors and review
 2. `yarn run start` on your computer to start the server on localhost:8000
 3. After successfully starting the server, you should see a line "On your network: http://*your_local_ip_address*:8000" in your terminal.
 4. Ensure that your computer and mobile device are on the ***same*** network. Point your mobile browser at the above URL.
+5. Follow steps 2 and 3 of the [PWA Setup Guide](https://github.com/chownces/cadet-frontend/wiki/Mobile-Development-Guide/_edit#setting-up-the-progressive-web-app-on-your-mobile-device) above
 
 ### Manual Browser Resizing Checks
 Currently, there is a single breakpoint at 768px. Manual resizing checks should toggle between the desktop and mobile versions at this breakpoint.
