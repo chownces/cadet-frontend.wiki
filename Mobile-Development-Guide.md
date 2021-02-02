@@ -21,7 +21,14 @@ With the introduction of the Mobile Workspace component, contributors and review
 4. Ensure that your computer and mobile device are on the ***same*** network. Point your mobile browser at the above URL.
 
 ### Manual Browser Resizing Checks
-<TODO>
+Currently, there is a single breakpoint at 768px. Manual resizing checks should toggle between the desktop and mobile versions at this breakpoint.
+#### App-wide features
+1. Application Navbar:
+    - Desktop Navbar collapses into a mobile hamburger menu and vice versa.
+
+#### Playground features
+1. 
+
 
 ## Mobile Developer Guide
 ## Mobile Workspace Set-up
