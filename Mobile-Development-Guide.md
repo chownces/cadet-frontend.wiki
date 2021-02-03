@@ -22,16 +22,39 @@ With the introduction of the Mobile Workspace component, contributors and review
 5. Follow steps 2 and 3 of the [PWA Setup Guide](https://github.com/chownces/cadet-frontend/wiki/Mobile-Development-Guide/_edit#setting-up-the-progressive-web-app-on-your-mobile-device) above
 
 ### Manual Browser Resizing Checks
-Currently, there is a single breakpoint at 768px. Manual resizing checks should toggle between the desktop and mobile versions at this breakpoint.
+Currently, there is a single breakpoint at 768px. Manual resizing checks should toggle between the desktop and mobile versions at this breakpoint and check for the following:
 #### App-wide features
 1. Application Navbar:
     - Desktop Navbar collapses into a mobile hamburger menu and vice versa.
 
 #### Playground features
-1. 
+1. Side Content Tabs:
+    - Desktop Side Content Tabs collapses into a row of tabs at the bottom of the page and vice versa.
+    - Toggle between tabs and resize the browser while in different tabs.
+    - Expected behaviour: 
+        - 'Introduction' and 'Remote Execution' tabs are not rendered in the mobile Playground.
+        - 'Editor' and 'Run' tabs are rendered at the left and right end of the row respectively in the mobile Playground.
+        - Resizing from 'Introduction' or 'Remote Execution' tab on desktop Playground to mobile Playground should automatically toggle to the 'Editor' tab.
+        - Resizing from 'Editor' or 'Run' tab on mobile Playground to desktop Playground should automatically toggle to the 'Introduction' tab.
+        - All other tabs should remain as is when toggling from desktop Playground to mobile Playground and vice versa.
 
+
+2. Ace Editor
+    - Input a long program (or newlines) such that you can scroll vertically within the editor input. Mobile soft-keyboard up events should not break the UI.
+    - Input a single long line in the editor such you can scroll horizontally within the editor input. Mobile soft-keyboard up events should not break the UI.
+
+3. Draggable Repl
+    - The Repl should be vertically draggable via the horizontal bar located above the row of tabs in the mobile Playground.
+    - The only exception is when the 'Stepper' tab is selected. The Repl is not draggable when the 'Stepper' tab is selected.
+
+4. Program Execution
+    - Upon clicking the 'Run' tab, the draggable Repl should 'pop up', displaying the Repl output.
+    - Upon clicking other tabs, the draggable Repl will be automatically 'closed'.
+    - The only exception is when the 'Stepper' tab is selected. When clicking the 'Run' tab while on the 'Stepper' tab, the app will remain on the 'Stepper' tab and display the Stepper output instead.
 
 ## Mobile Developer Guide
+### Future Extensions
+
 ## Mobile Workspace Set-up
 ### Libraries used
 * react-responsive
