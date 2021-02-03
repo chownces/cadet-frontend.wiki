@@ -52,7 +52,10 @@ Currently, there is a single breakpoint at 768px. Manual resizing checks should 
     - Upon clicking other tabs, the draggable Repl will be automatically 'closed'.
     - The only exception is when the 'Stepper' tab is selected. When clicking the 'Run' tab while on the 'Stepper' tab, the app will remain on the 'Stepper' tab and display the Stepper output instead.
 
-5. Orientation Change
+5. Setting Editor Breakpoints
+    - *(this feature has yet to be tested and documented on the mobile playground)*
+
+6. Orientation Change
     - Rotating the device from portrait to landscape should trigger a Blueprint Dialog component with the following message: "Please turn back to portrait orientation!"
     - Refreshing the page while in landscape should still display the above message.
     - The message should disappear upon returning to the portrait orientation.
