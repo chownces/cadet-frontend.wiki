@@ -41,7 +41,7 @@ Currently, there is a single breakpoint at 768px. Manual resizing checks should 
 
 2. Ace Editor
     - Input a long program (or newlines) such that you can scroll vertically within the editor input. Mobile soft-keyboard up events should not break the UI.
-    - Input a single long line in the editor such you can scroll horizontally within the editor input. Mobile soft-keyboard up events should not break the UI.
+    - Input a single long line in the editor such that you can scroll horizontally within the editor input. Mobile soft-keyboard up events should not break the UI.
 
 3. Draggable Repl
     - The Repl should be vertically draggable via the horizontal bar located above the row of tabs in the mobile Playground.
@@ -51,6 +51,11 @@ Currently, there is a single breakpoint at 768px. Manual resizing checks should 
     - Upon clicking the 'Run' tab, the draggable Repl should 'pop up', displaying the Repl output.
     - Upon clicking other tabs, the draggable Repl will be automatically 'closed'.
     - The only exception is when the 'Stepper' tab is selected. When clicking the 'Run' tab while on the 'Stepper' tab, the app will remain on the 'Stepper' tab and display the Stepper output instead.
+
+5. Orientation Change
+    - Rotating the device from portrait to landscape should trigger a Blueprint Dialog component with the following message: "Please turn back to portrait orientation!"
+    - Refreshing the page while in landscape should still display the above message.
+    - The message should disappear upon returning to the portrait orientation.
 
 ## Mobile Developer Guide
 ### Future Extensions
